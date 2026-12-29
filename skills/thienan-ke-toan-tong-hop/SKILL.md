@@ -23,7 +23,7 @@ Chênh chia hết cho 9: có thể đảo số; bằng một chứng từ: thi�
 
 ## Thuế
 
-Kiểm tra thuế suất theo ngày lập hóa đơn, điều kiện khấu trừ, thanh toán không dùng tiền mặt. Hạn nộp tra lịch hiện hành và nghỉ lễ.
+Kiểm tra **thời điểm phải lập hóa đơn** (xây dựng: thường khi nghiệm thu, bàn giao, tra quy định hiện hành) rồi mới xét thuế suất; nghiệm thu năm trước mà nay mới lập là lập chậm, hỏi Kế toán trưởng. Kiểm tra điều kiện khấu trừ, thanh toán không dùng tiền mặt. Hạn nộp tra lịch hiện hành và nghỉ lễ.
 
 ## Căn cứ pháp lý
 
