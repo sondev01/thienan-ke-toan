@@ -1,0 +1,16 @@
+{
+  "name": "thienan-ke-toan",
+  "owner": {
+    "name": "Phòng Kế toán"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Kế toán: 4 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-ke-toan",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Kế toán: 4 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
