@@ -17,6 +17,14 @@ description: Hỗ trợ nhân viên kế toán kiểm tra hồ sơ thanh toán, 
 
 Nhà cung cấp báo đổi tài khoản qua email hoặc tin nhắn: **không chuyển**, gọi số đã có trong hợp đồng để xác nhận, có văn bản đóng dấu, người thứ hai duyệt.
 
+## Nội dung chuyển khoản
+
+Ghi theo thứ tự: **mã công trình, số hóa đơn, nội dung ngắn**, ví dụ `[mã công trình] HD 0123 TT xi mang`. Chưa biết mã công trình thì hỏi, không tự đặt. Một lần chuyển cho nhiều công trình thì tách lệnh theo công trình, hoặc ghi đủ các mã và lập bảng kê kèm theo.
+
+## Đối chiếu công nợ
+
+Tách ba cột **trước VAT, VAT, tổng thanh toán** cho cả số bên mình và số nhà cung cấp, rồi mới tính chênh lệch. Số nhà cung cấp gửi chưa rõ đã gồm VAT chưa thì hỏi trước, không kết luận là lệch.
+
 ## Hóa đơn
 
 Tra trạng thái trên cổng của cơ quan thuế; kiểm tra ngày lập, thuế suất, nội dung khớp hàng nhận. Sai sót xử lý theo quy định hiện hành, tra trước khi hướng dẫn.

@@ -1,5 +1,10 @@
 # Nhật ký thay đổi
 
+## 0.1.3 (bản đề xuất, chờ duyệt)
+
+- Kế toán viên: nội dung chuyển khoản bắt đầu bằng mã công trình (2 góp ý).
+- Kế toán viên: bảng đối chiếu công nợ tách cột trước VAT, VAT, tổng (1 góp ý).
+
 ## 0.1.2 (29/12/2026)
 
 - Sửa theo 426 câu hỏi thử của cả 23 phòng: bổ sung quy trình còn thiếu ở nhiều vị trí, cập nhật quy định về thuế, hóa đơn, giao dịch liên kết, PCCC, giờ lái xe, đất đai, ngoại hối.
